@@ -1,7 +1,17 @@
 import { expect, it } from "vitest";
+// type Cache = {
+//   [prop: string]: string;
+// }
+interface Cache {
+  [prop: string]: string;
+}
 
 const createCache = () => {
-  const cache = {};
+  // const cache: Record<string, string> = {};
+  // const cache: {
+  //   [prop: string]: string
+  // } = {};
+  const cache: Cache = {};
 
   const add = (id: string, value: string) => {
     cache[id] = value;
